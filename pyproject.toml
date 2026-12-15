@@ -1,0 +1,20 @@
+[project]
+name = "remotefit"
+version = "0.1.0"
+description = "Check whether a job listing is open to you from Türkiye/Egypt, and how well you fit it."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+remotefit = "remotefit.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["remotefit"]
+
+[tool.setuptools.package-data]
+remotefit = ["profile.json"]

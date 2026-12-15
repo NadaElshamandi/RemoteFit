@@ -1,0 +1,13 @@
+Junior Full-Stack Engineer (Remote)
+SYNTHETIC EXAMPLE - not a real listing.
+
+About the role
+You will build product features in TypeScript and Python, including LLM-powered search.
+This role is open to candidates across EMEA. We work in CET and ask for 4 hours of overlap with CET.
+
+What we look for
+- 0-2 years of experience, internships count
+- TypeScript, React, Node.js
+- Python, FastAPI, PostgreSQL
+- Interest in RAG and LLM evaluation framework design
+- Unit tests and CI/CD with GitHub Actions

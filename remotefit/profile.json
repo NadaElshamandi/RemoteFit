@@ -1,0 +1,13 @@
+{
+  "name": "Nada Elshamandi",
+  "home_utc_offset": 3,
+  "working_window_local": [9, 21],
+  "min_overlap_hours": 4,
+  "enrolled_until": "2027-01-31",
+  "skills": [
+    "python", "typescript", "javascript", "react native", "expo", "sql", "postgresql",
+    "pgvector", "embeddings", "rag", "rest api", "c#", ".net", "pytorch", "scikit-learn",
+    "mlops", "pyspark", "git", "linux", "playwright", "tailwind"
+  ],
+  "learning": ["llm", "evals", "fastapi", "testing", "ci/cd", "docker", "agents", "react", "next.js"]
+}
